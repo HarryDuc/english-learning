@@ -1,0 +1,73 @@
+{
+  "header": {
+    "title": "Welcome back! 👋",
+    "subtitle": "Continue your language learning journey today"
+  },
+  "progress": {
+    "wordsLearned": {
+      "title": "Words learned",
+      "subtitle": "of 5,000 target"
+    },
+    "masteryRate": {
+      "title": "Mastery rate",
+      "subtitle": "Vocabulary & Grammar"
+    },
+    "xpPoints": {
+      "title": "XP points",
+      "subtitle": "Level 12"
+    },
+    "accuracy": {
+      "title": "Accuracy",
+      "subtitle": "Last 7 days"
+    }
+  },
+  "leaderboard": {
+    "title": "Top learners",
+    "userLabel": "User {{rank}}",
+    "userXp": "{{xp}} XP"
+  },
+  "charts": {
+    "title": "Learning progress",
+    "vocabularyPlaceholder": "Vocabulary Progress Chart",
+    "accuracyPlaceholder": "Accuracy Trend Chart"
+  },
+  "dailyChallenge": {
+    "title": "Daily challenge",
+    "description": "Complete today's challenges to maintain your streak!",
+    "startButton": "Start challenge",
+    "items": {
+      "vocabulary": {
+        "type": "Vocabulary",
+        "unit": "words"
+      },
+      "translation": {
+        "type": "Translation",
+        "unit": "sentences"
+      },
+      "pronunciation": {
+        "type": "Pronunciation",
+        "unit": "exercise"
+      }
+    }
+  },
+  "quickAccess": {
+    "title": "Quick access",
+    "items": {
+      "vocabulary": "Vocabulary",
+      "translation": "Translation",
+      "pronunciation": "Pronunciation",
+      "grammar": "Grammar",
+      "review": "Review"
+    }
+  },
+  "streakCard": {
+    "title": "Current streak",
+    "days": "days",
+    "encouragement": "Keep it up! You're on fire!",
+    "hint": "Complete today's challenge to maintain your streak"
+  },
+  "progressCard": {
+    "trendLabel": "vs last week"
+  }
+}
+

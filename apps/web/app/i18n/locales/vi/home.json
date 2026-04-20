@@ -1,0 +1,212 @@
+{
+  "nav": {
+    "brand": "SpeakFlow English",
+    "features": "Tính năng",
+    "howItWorks": "Cách hoạt động",
+    "reviews": "Đánh giá",
+    "faq": "FAQ",
+    "cta": "Học thử miễn phí"
+  },
+  "hero": {
+    "badge": "Nền tảng học từ vựng thông minh #1",
+    "title": {
+      "line1": "Nắm vững từ vựng",
+      "highlight": "tiếng Anh nhanh",
+      "line3": "hơn bao giờ hết"
+    },
+    "description": "SpeakFlow kết hợp Flashcard, Trắc nghiệm và Luyện nghe với thuật toán SRS để giúp bạn ghi nhớ từ vựng lâu dài một cách khoa học.",
+    "primaryCta": "Bắt đầu miễn phí",
+    "secondaryCta": "Khám phá khóa học",
+    "stats": [
+      {
+        "value": "50,000+",
+        "label": "Từ vựng trong thư viện"
+      },
+      {
+        "value": "120+",
+        "label": "Khóa học chuyên đề"
+      },
+      {
+        "value": "98%",
+        "label": "Học viên hài lòng"
+      }
+    ]
+  },
+  "dashboardCard": {
+    "title": "Dashboard học tập",
+    "live": "Live",
+    "description": "Một giao diện thống nhất cho học viên theo dõi tiến độ, streak và lộ trình ôn tập theo ngày.",
+    "weeklyGoal": {
+      "label": "Mục tiêu tuần này",
+      "value": "18 phiên học",
+      "progress": "78%",
+      "change": "+4 so với tuần trước"
+    },
+    "masteredWords": {
+      "label": "Từ đã thuộc",
+      "value": "1,240",
+      "streakLabel": "Streak 7 ngày",
+      "streakValue": "07"
+    },
+    "completedLessons": {
+      "label": "Bài học hoàn thành",
+      "value": "18/24",
+      "nextReview": "Ôn tập sau 2 giờ",
+      "nextSession": "Phiên học tiếp theo"
+    }
+  },
+  "socialProof": {
+    "items": [
+      {
+        "value": "92%",
+        "label": "Học viên duy trì streak trên 2 tuần"
+      },
+      {
+        "value": "3x",
+        "label": "Tăng tốc độ phản xạ tiếng Anh"
+      },
+      {
+        "value": "1M+",
+        "label": "Đoạn hội thoại đã được luyện tập"
+      },
+      {
+        "value": "24/7",
+        "label": "AI coach luôn sẵn sàng hỗ trợ"
+      }
+    ]
+  },
+  "features": {
+    "eyebrow": "Features",
+    "title": "Mọi thứ bạn cần để học tiếng Anh hiệu quả trong một nền tảng",
+    "items": [
+      {
+        "title": "Luyện nói với AI Coach",
+        "description": "Thực hành hội thoại theo tình huống thực tế, nhận phản hồi tức thì về phát âm, ngữ điệu và độ tự nhiên."
+      },
+      {
+        "title": "Lộ trình cá nhân hóa",
+        "description": "Hệ thống tự động phân tích điểm yếu để gợi ý bài học phù hợp với trình độ, mục tiêu và thời gian của bạn."
+      },
+      {
+        "title": "Học từ vựng theo ngữ cảnh",
+        "description": "Không học vẹt. Mỗi từ đều đi kèm ví dụ, hình ảnh và bài tập ôn tập thông minh theo cơ chế lặp lại ngắt quãng."
+      },
+      {
+        "title": "Phân tích tiến độ rõ ràng",
+        "description": "Theo dõi số giờ học, độ chính xác, số từ đã ghi nhớ và tốc độ tiến bộ qua dashboard trực quan."
+      },
+      {
+        "title": "Cộng đồng luyện tập",
+        "description": "Tham gia phòng luyện nói, mini challenge và bảng xếp hạng để duy trì động lực học mỗi ngày."
+      },
+      {
+        "title": "Nội dung đa kỹ năng",
+        "description": "Kết hợp nghe, nói, đọc, viết thông qua video lessons, chủ đề hội thoại và tình huống công việc đời thực."
+      }
+    ]
+  },
+  "howItWorks": {
+    "eyebrow": "Cách hoạt động",
+    "title": "Bắt đầu chỉ trong 4 bước",
+    "description": "Hành trình học từ vựng của bạn bắt đầu ngay hôm nay - đơn giản, nhanh chóng và hiệu quả.",
+    "cta": "Tạo tài khoản ngay",
+    "steps": [
+      {
+        "step": "01",
+        "title": "Làm bài kiểm tra đầu vào",
+        "description": "Đánh giá nhanh từ vựng, ngữ pháp, phát âm và phản xạ để xác định đúng trình độ hiện tại."
+      },
+      {
+        "step": "02",
+        "title": "Nhận kế hoạch học 30 ngày",
+        "description": "Mỗi ngày 15-30 phút với bài học rõ ràng: học mới, luyện tập và ôn lại theo nhịp độ cá nhân."
+      },
+      {
+        "step": "03",
+        "title": "Luyện thực chiến với AI",
+        "description": "Mô phỏng hội thoại công việc, du lịch, phỏng vấn và cuộc sống, giúp bạn nói tự tin hơn từng ngày."
+      },
+      {
+        "step": "04",
+        "title": "Đo tiến bộ theo tuần",
+        "description": "Báo cáo chi tiết kỹ năng mạnh/yếu và gợi ý điều chỉnh để đạt mục tiêu điểm số hoặc giao tiếp."
+      }
+    ]
+  },
+  "learningPaths": {
+    "eyebrow": "Lộ trình học",
+    "title": "Thiết kế riêng cho mục tiêu của bạn",
+    "items": [
+      "Giao tiếp công việc: họp, trình bày, viết email chuyên nghiệp",
+      "Luyện thi: IELTS Speaking, TOEIC Listening, phản xạ phỏng vấn",
+      "Giao tiếp đời sống: du lịch, networking, small talk tự nhiên"
+    ]
+  },
+  "outcomes": {
+    "eyebrow": "Cam kết kết quả",
+    "title": "Bạn sẽ thấy tiến bộ rõ sau 2 tuần",
+    "items": [
+      {
+        "week": "Tuần 1",
+        "result": "Tăng vốn từ vựng chủ đề trọng tâm"
+      },
+      {
+        "week": "Tuần 2",
+        "result": "Phản xạ hội thoại nhanh và tự tin hơn"
+      },
+      {
+        "week": "Tuần 4",
+        "result": "Có thể giao tiếp trôi chảy trong các tình huống quen thuộc"
+      }
+    ]
+  },
+  "testimonials": {
+    "eyebrow": "Learner stories",
+    "title": "Học viên nói gì về hành trình cùng SpeakFlow",
+    "items": [
+      {
+        "name": "Hà Vy",
+        "role": "Marketing Executive",
+        "content": "Sau 6 tuần mình tự tin thuyết trình bằng tiếng Anh trong cuộc họp với khách hàng nước ngoài."
+      },
+      {
+        "name": "Minh Khang",
+        "role": "Sinh viên năm 3",
+        "content": "Ứng dụng giúp mình tăng 1.5 band IELTS Speaking nhờ luyện phản xạ mỗi ngày với AI coach."
+      },
+      {
+        "name": "Quỳnh Anh",
+        "role": "Freelancer",
+        "content": "Mình thích nhất phần lộ trình cá nhân hóa, học đúng trọng tâm nên không còn bị quá tải."
+      }
+    ]
+  },
+  "faq": {
+    "eyebrow": "FAQ",
+    "title": "Câu hỏi thường gặp trước khi bắt đầu",
+    "items": [
+      {
+        "question": "Người mới bắt đầu có học được không?",
+        "answer": "Có. Hệ thống có bài kiểm tra đầu vào và tự động thiết kế lộ trình từ cơ bản đến nâng cao."
+      },
+      {
+        "question": "Mỗi ngày cần học bao lâu?",
+        "answer": "Bạn chỉ cần 15-30 phút/ngày. Bài học được chia nhỏ để duy trì thói quen mà không bị áp lực."
+      },
+      {
+        "question": "Có luyện được phát âm chuẩn không?",
+        "answer": "Có. AI phân tích phát âm theo âm tiết, nhịp điệu và trọng âm để bạn sửa lỗi chính xác hơn."
+      },
+      {
+        "question": "Có phù hợp cho người đi làm bận rộn?",
+        "answer": "Rất phù hợp. Nội dung ngắn, theo mục tiêu cụ thể như giao tiếp công việc, email, họp và phỏng vấn."
+      }
+    ]
+  },
+  "cta": {
+    "eyebrow": "Start now",
+    "title": "Sẵn sàng bứt phá tiếng Anh để mở rộng cơ hội nghề nghiệp?",
+    "primary": "Dùng thử 7 ngày",
+    "secondary": "Tư vấn lộ trình"
+  }
+}

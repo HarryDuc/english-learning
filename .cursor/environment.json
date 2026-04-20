@@ -1,0 +1,14 @@
+{
+  "install": "pnpm install",
+  "start": "pnpm dev",
+  "terminals": [
+    {
+      "name": "Dev (monorepo root)",
+      "command": "pnpm dev"
+    },
+    {
+      "name": "Dev (apps/admin only)",
+      "command": "pnpm --filter apps-admin dev"
+    }
+  ]
+}

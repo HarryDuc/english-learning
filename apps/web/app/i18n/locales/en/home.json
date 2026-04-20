@@ -1,0 +1,212 @@
+{
+  "nav": {
+    "brand": "SpeakFlow English",
+    "features": "Features",
+    "howItWorks": "How it works",
+    "reviews": "Reviews",
+    "faq": "FAQ",
+    "cta": "Try for free"
+  },
+  "hero": {
+    "badge": "The #1 smart vocabulary learning platform",
+    "title": {
+      "line1": "Master English vocabulary",
+      "highlight": "faster",
+      "line3": "than ever before"
+    },
+    "description": "SpeakFlow combines flashcards, quizzes, and listening practice with an SRS algorithm to help you remember vocabulary for the long term in a scientific way.",
+    "primaryCta": "Start for free",
+    "secondaryCta": "Explore courses",
+    "stats": [
+      {
+        "value": "50,000+",
+        "label": "Words in the library"
+      },
+      {
+        "value": "120+",
+        "label": "Specialized courses"
+      },
+      {
+        "value": "98%",
+        "label": "Satisfied learners"
+      }
+    ]
+  },
+  "dashboardCard": {
+    "title": "Learning dashboard",
+    "live": "Live",
+    "description": "A unified interface for learners to track progress, streaks, and daily review plans.",
+    "weeklyGoal": {
+      "label": "This week's goal",
+      "value": "18 study sessions",
+      "progress": "78%",
+      "change": "+4 compared to last week"
+    },
+    "masteredWords": {
+      "label": "Mastered words",
+      "value": "1,240",
+      "streakLabel": "7-day streak",
+      "streakValue": "07"
+    },
+    "completedLessons": {
+      "label": "Completed lessons",
+      "value": "18/24",
+      "nextReview": "Review again in 2 hours",
+      "nextSession": "Next session"
+    }
+  },
+  "socialProof": {
+    "items": [
+      {
+        "value": "92%",
+        "label": "Learners keep a streak for more than 2 weeks"
+      },
+      {
+        "value": "3x",
+        "label": "Faster English response speed"
+      },
+      {
+        "value": "1M+",
+        "label": "Conversation snippets practiced"
+      },
+      {
+        "value": "24/7",
+        "label": "AI coach ready to support anytime"
+      }
+    ]
+  },
+  "features": {
+    "eyebrow": "Features",
+    "title": "Everything you need to learn English effectively in one platform",
+    "items": [
+      {
+        "title": "Practice speaking with an AI Coach",
+        "description": "Train with real-life scenarios and get instant feedback on pronunciation, intonation, and naturalness."
+      },
+      {
+        "title": "Personalized roadmap",
+        "description": "The system analyzes your weak points automatically to suggest lessons that match your level, goals, and schedule."
+      },
+      {
+        "title": "Learn vocabulary in context",
+        "description": "No rote memorization. Every word comes with examples, visuals, and smart review exercises powered by spaced repetition."
+      },
+      {
+        "title": "Clear progress insights",
+        "description": "Track study hours, accuracy, remembered words, and improvement speed through a visual dashboard."
+      },
+      {
+        "title": "Practice community",
+        "description": "Join speaking rooms, mini challenges, and leaderboards to stay motivated every day."
+      },
+      {
+        "title": "Multi-skill content",
+        "description": "Combine listening, speaking, reading, and writing through video lessons, conversation topics, and real work situations."
+      }
+    ]
+  },
+  "howItWorks": {
+    "eyebrow": "How it works",
+    "title": "Start in just 4 steps",
+    "description": "Your vocabulary journey starts today: simple, fast, and effective.",
+    "cta": "Create your account now",
+    "steps": [
+      {
+        "step": "01",
+        "title": "Take the placement test",
+        "description": "Quickly assess vocabulary, grammar, pronunciation, and response speed to identify your current level accurately."
+      },
+      {
+        "step": "02",
+        "title": "Get a 30-day learning plan",
+        "description": "Study 15-30 minutes a day with a clear routine: learn, practice, and review at your own pace."
+      },
+      {
+        "step": "03",
+        "title": "Practice real scenarios with AI",
+        "description": "Simulate work, travel, interview, and daily-life conversations to help you speak more confidently each day."
+      },
+      {
+        "step": "04",
+        "title": "Measure weekly progress",
+        "description": "Receive detailed reports on strengths, weaknesses, and adjustments to reach your test or communication goals."
+      }
+    ]
+  },
+  "learningPaths": {
+    "eyebrow": "Learning paths",
+    "title": "Tailored to your goals",
+    "items": [
+      "Work communication: meetings, presentations, and professional emails",
+      "Test prep: IELTS Speaking, TOEIC Listening, and interview response skills",
+      "Daily communication: travel, networking, and natural small talk"
+    ]
+  },
+  "outcomes": {
+    "eyebrow": "Results promise",
+    "title": "You will notice clear progress in 2 weeks",
+    "items": [
+      {
+        "week": "Week 1",
+        "result": "Build stronger vocabulary in your focus topics"
+      },
+      {
+        "week": "Week 2",
+        "result": "Respond in conversations faster and with more confidence"
+      },
+      {
+        "week": "Week 4",
+        "result": "Communicate smoothly in familiar real-life situations"
+      }
+    ]
+  },
+  "testimonials": {
+    "eyebrow": "Learner stories",
+    "title": "What learners say about their journey with SpeakFlow",
+    "items": [
+      {
+        "name": "Ha Vy",
+        "role": "Marketing Executive",
+        "content": "After 6 weeks, I felt confident presenting in English during meetings with international clients."
+      },
+      {
+        "name": "Minh Khang",
+        "role": "Third-year student",
+        "content": "The app helped me increase my IELTS Speaking score by 1.5 bands thanks to daily practice with the AI coach."
+      },
+      {
+        "name": "Quynh Anh",
+        "role": "Freelancer",
+        "content": "My favorite part is the personalized roadmap. I study exactly what matters, so I no longer feel overwhelmed."
+      }
+    ]
+  },
+  "faq": {
+    "eyebrow": "FAQ",
+    "title": "Frequently asked questions before you begin",
+    "items": [
+      {
+        "question": "Can complete beginners learn with this?",
+        "answer": "Yes. The system includes a placement test and automatically creates a roadmap from beginner to advanced levels."
+      },
+      {
+        "question": "How long should I study each day?",
+        "answer": "You only need 15-30 minutes a day. Lessons are broken into small chunks so you can build the habit without pressure."
+      },
+      {
+        "question": "Can I improve my pronunciation accurately?",
+        "answer": "Yes. AI analyzes syllables, rhythm, and stress patterns so you can correct mistakes more precisely."
+      },
+      {
+        "question": "Is it suitable for busy professionals?",
+        "answer": "Absolutely. Content is short and goal-based, focusing on work communication, email, meetings, and interviews."
+      }
+    ]
+  },
+  "cta": {
+    "eyebrow": "Start now",
+    "title": "Ready to boost your English and unlock more career opportunities?",
+    "primary": "Try it for 7 days",
+    "secondary": "Get a learning consultation"
+  }
+}

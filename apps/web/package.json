@@ -1,0 +1,22 @@
+{
+  "name": "apps-web",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "lingui compile && next build",
+    "start": "next start",
+    "lint": "eslint",
+    "lingui:extract": "lingui extract",
+    "lingui:compile": "lingui compile"
+  },
+  "dependencies": {
+    "packages-shared": "workspace:*",
+    "packages-ui": "workspace:*",
+    "i18next": "26.0.5",
+    "lucide-react": "0.468.0",
+    "next-i18next": "16.0.5",
+    "react-i18next": "17.0.3",
+    "reactflow": "11.11.4"
+  }
+}

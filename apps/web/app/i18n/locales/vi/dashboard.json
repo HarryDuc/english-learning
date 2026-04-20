@@ -1,0 +1,73 @@
+{
+  "header": {
+    "title": "Chào mừng bạn quay lại! 👋",
+    "subtitle": "Tiếp tục hành trình học ngôn ngữ của bạn hôm nay"
+  },
+  "progress": {
+    "wordsLearned": {
+      "title": "Từ đã học",
+      "subtitle": "trên mục tiêu 5.000"
+    },
+    "masteryRate": {
+      "title": "Tỷ lệ thành thạo",
+      "subtitle": "Từ vựng & Ngữ pháp"
+    },
+    "xpPoints": {
+      "title": "Điểm XP",
+      "subtitle": "Cấp độ 12"
+    },
+    "accuracy": {
+      "title": "Độ chính xác",
+      "subtitle": "7 ngày gần nhất"
+    }
+  },
+  "leaderboard": {
+    "title": "Top học viên",
+    "userLabel": "Người dùng {{rank}}",
+    "userXp": "{{xp}} XP"
+  },
+  "charts": {
+    "title": "Tiến độ học tập",
+    "vocabularyPlaceholder": "Biểu đồ tiến độ từ vựng",
+    "accuracyPlaceholder": "Biểu đồ xu hướng độ chính xác"
+  },
+  "dailyChallenge": {
+    "title": "Thử thách hằng ngày",
+    "description": "Hoàn thành các thử thách hôm nay để duy trì streak của bạn!",
+    "startButton": "Bắt đầu thử thách",
+    "items": {
+      "vocabulary": {
+        "type": "Từ vựng",
+        "unit": "từ"
+      },
+      "translation": {
+        "type": "Dịch câu",
+        "unit": "câu"
+      },
+      "pronunciation": {
+        "type": "Phát âm",
+        "unit": "bài tập"
+      }
+    }
+  },
+  "quickAccess": {
+    "title": "Truy cập nhanh",
+    "items": {
+      "vocabulary": "Từ vựng",
+      "translation": "Dịch thuật",
+      "pronunciation": "Phát âm",
+      "grammar": "Ngữ pháp",
+      "review": "Ôn tập"
+    }
+  },
+  "streakCard": {
+    "title": "Streak hiện tại",
+    "days": "ngày",
+    "encouragement": "Tiếp tục nhé! Bạn đang rất sung!",
+    "hint": "Hoàn thành thử thách hôm nay để duy trì streak"
+  },
+  "progressCard": {
+    "trendLabel": "so với tuần trước"
+  }
+}
+

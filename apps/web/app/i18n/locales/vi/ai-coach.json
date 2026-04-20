@@ -1,0 +1,61 @@
+{
+  "header": {
+    "title": "Huấn luyện hội thoại AI",
+    "subtitle": "Luyện hội thoại thời gian thực với phản hồi giọng nói, chấm điểm độ trôi chảy và sửa lỗi ngay lập tức."
+  },
+  "topics": {
+    "helper": "Chọn ngữ cảnh",
+    "title": "Chủ đề hội thoại",
+    "startVoiceCall": "Bắt đầu gọi giọng nói",
+    "items": ["Du lịch", "Kinh doanh", "Phỏng vấn", "Đời sống", "Tiếng Anh IT"]
+  },
+  "chat": {
+    "coachName": "Coach Nova",
+    "status": "Live • Đang lắng nghe",
+    "inputPlaceholder": "Nhập câu trả lời hoặc bấm mic để nói...",
+    "score": {
+      "fluency": "Độ trôi chảy",
+      "grammar": "Ngữ pháp",
+      "vocabulary": "Từ vựng"
+    },
+    "seedMessages": [
+      {
+        "role": "coach",
+        "content": "Chào bạn! Sẵn sàng luyện tập chưa? Hôm nay chúng ta sẽ tập trung vào cách giao tiếp trong cuộc họp. Hãy giới thiệu bản thân như khi bạn vừa tham gia một team mới."
+      },
+      {
+        "role": "user",
+        "content": "Chào mọi người, mình là Alex. Mình sẽ phụ trách vai trò Product Manager cho đợt phát hành sắp tới.",
+        "score": {
+          "fluency": 78,
+          "grammar": 85,
+          "vocabulary": 72
+        }
+      },
+      {
+        "role": "coach",
+        "content": "Giới thiệu rất tốt! Bạn có thể nói \"I will be the product manager\" thay vì \"I will be your\" để nghe tự tin hơn. Thêm một câu về kinh nghiệm sẽ giúp bạn thuyết phục hơn."
+      }
+    ]
+  },
+  "sidePanel": {
+    "instantFeedback": {
+      "title": "Phản hồi tức thì",
+      "items": [
+        "Highlight lỗi ngữ pháp ngay trong câu",
+        "Gợi ý nâng cấp từ vựng",
+        "Mẹo chỉnh giọng điệu (trang trọng, ngắn gọn, tự nhiên)"
+      ]
+    },
+    "sessionProgress": {
+      "title": "Tiến độ buổi học",
+      "fluency": "Độ trôi chảy",
+      "grammar": "Ngữ pháp"
+    },
+    "stylePresets": {
+      "title": "Preset phong cách",
+      "items": ["Trang trọng", "Ngắn gọn", "Học thuật", "Tự nhiên", "Kinh doanh"]
+    }
+  }
+}
+

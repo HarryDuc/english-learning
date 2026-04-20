@@ -1,0 +1,93 @@
+{
+  "summary": {
+    "displayName": "Display name",
+    "phone": "Phone",
+    "joined": "Joined",
+    "lastLogin": "Last login"
+  },
+  "learningOverview": {
+    "lessonProgress": {
+      "title": "Lesson progress",
+      "subtitle": "{{completed}}/{{total}} completed"
+    },
+    "vocabularyAchieved": {
+      "title": "Vocabulary achieved",
+      "subtitle": "Goal {{target}} words"
+    },
+    "weeklyStudy": {
+      "title": "Study time / week",
+      "hours": "{{hours}} hours",
+      "streak": "Current streak: {{days}} days"
+    }
+  },
+  "courses": {
+    "title": "Current courses",
+    "progressLabel": "{{completed}}/{{total}} lessons completed"
+  },
+  "achievements": {
+    "title": "Recent achievements",
+    "earnedAt": "Earned: {{date}}"
+  },
+  "activities": {
+    "title": "Recent activities",
+    "score": "Score",
+    "duration": "Duration"
+  },
+  "security": {
+    "title": "Account security",
+    "current": "Current",
+    "lastActive": "Last active: {{date}}"
+  },
+  "appearance": {
+    "title": "Appearance",
+    "themeLabel": "Theme",
+    "themes": {
+      "light": "Light",
+      "dark": "Dark",
+      "system": "System"
+    }
+  },
+  "notifications": {
+    "title": "Notifications",
+    "items": {
+      "dailyReminder": {
+        "label": "Daily reminder",
+        "description": "Get reminded to study daily"
+      },
+      "streakReminder": {
+        "label": "Streak reminder",
+        "description": "Notifications about your streak"
+      },
+      "achievement": {
+        "label": "Achievement",
+        "description": "When you earn badges"
+      },
+      "weeklyReport": {
+        "label": "Weekly report",
+        "description": "Weekly progress summary"
+      }
+    }
+  },
+  "languageRegion": {
+    "title": "Language & Region",
+    "interfaceLanguage": "Interface language",
+    "learningLanguage": "Learning language",
+    "languages": {
+      "en": "English",
+      "vi": "Vietnamese",
+      "zh": "Chinese"
+    }
+  },
+  "learningPreferences": {
+    "title": "Learning preferences",
+    "dailyGoal": "Daily goal (words)",
+    "difficultyLevel": "Difficulty level",
+    "levels": {
+      "beginner": "Beginner",
+      "intermediate": "Intermediate",
+      "advanced": "Advanced"
+    },
+    "save": "Save preferences"
+  }
+}
+

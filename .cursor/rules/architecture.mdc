@@ -1,0 +1,37 @@
+---
+description: Project monorepo architecture overview - structure, tech stack, and development principles
+globs: []
+alwaysApply: true
+---
+
+# Project Architecture
+
+## Tech Stack
+- **Frontend apps**: Next.js 16 + React 19 + TypeScript, Tailwind CSS, Lingui (i18n)
+- **Backend API**: NestJS 11, TypeORM + Mongoose + MongoDB
+- **Monorepo**: Turbo repo + pnpm workspaces
+
+## Package Structure
+```
+apps/
+└── admin/   # Next.js admin dashboard
+└── server/  # NestJS API
+└── web/     # Next.js marketing / customer-facing site
+
+packages/
+├── config/     # Shared config (eslint/tsconfig/etc.)
+├── contracts/  # Cross-app contracts (DTOs, schemas, API types)
+├── core/       # Shared domain/business logic (no app-specific UI)
+├── shared/     # Shared low-level utilities/types used across packages
+├── sdk/        # SDKs/adapters for external services & integrations
+├── ui/         # Shared UI components/design system
+└── utils/      # Generic utilities (pure functions, no framework deps)
+```
+
+## Key Principles
+- **Functional components only** (no classes)
+- **Named exports only** (no default exports)
+- **Types over interfaces** (except for extending third-party)
+- **String literals over enums** (except GraphQL)
+- **No 'any' type allowed**
+- **Event handlers over useEffect** for state updates

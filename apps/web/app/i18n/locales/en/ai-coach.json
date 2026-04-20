@@ -1,0 +1,61 @@
+{
+  "header": {
+    "title": "AI Conversation Coach",
+    "subtitle": "Practice real-time conversations with voice feedback, fluency scoring, and instant corrections."
+  },
+  "topics": {
+    "helper": "Select a context",
+    "title": "Conversation topics",
+    "startVoiceCall": "Start voice call",
+    "items": ["Travel", "Business", "Interview", "Daily Life", "IT English"]
+  },
+  "chat": {
+    "coachName": "Coach Nova",
+    "status": "Live • Listening",
+    "inputPlaceholder": "Type your response or press mic to speak...",
+    "score": {
+      "fluency": "Fluency",
+      "grammar": "Grammar",
+      "vocabulary": "Vocabulary"
+    },
+    "seedMessages": [
+      {
+        "role": "coach",
+        "content": "Hi! Ready to practice? Today we will focus on business meeting etiquette. Please introduce yourself as if you are joining a new team."
+      },
+      {
+        "role": "user",
+        "content": "Hi everyone, my name is Alex. I will be your product manager for the new release.",
+        "score": {
+          "fluency": 78,
+          "grammar": 85,
+          "vocabulary": 72
+        }
+      },
+      {
+        "role": "coach",
+        "content": "Great introduction! Try saying \"I will be the product manager\" instead of \"I will be your\" to sound more confident. Mention your experience to add credibility."
+      }
+    ]
+  },
+  "sidePanel": {
+    "instantFeedback": {
+      "title": "Instant feedback",
+      "items": [
+        "Grammar mistakes highlighted inline",
+        "Vocabulary upgrade suggestions",
+        "Tone adjustment tips (formal, concise, natural)"
+      ]
+    },
+    "sessionProgress": {
+      "title": "Session progress",
+      "fluency": "Fluency",
+      "grammar": "Grammar"
+    },
+    "stylePresets": {
+      "title": "Style presets",
+      "items": ["Formal", "Concise", "Academic", "Natural", "Business"]
+    }
+  }
+}
+

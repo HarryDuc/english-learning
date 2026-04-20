@@ -1,0 +1,93 @@
+{
+  "summary": {
+    "displayName": "Tên hiển thị",
+    "phone": "Số điện thoại",
+    "joined": "Ngày tham gia",
+    "lastLogin": "Lần đăng nhập gần nhất"
+  },
+  "learningOverview": {
+    "lessonProgress": {
+      "title": "Tiến độ bài học",
+      "subtitle": "{{completed}}/{{total}} đã hoàn thành"
+    },
+    "vocabularyAchieved": {
+      "title": "Từ vựng đạt được",
+      "subtitle": "Mục tiêu {{target}} từ"
+    },
+    "weeklyStudy": {
+      "title": "Thời gian học / tuần",
+      "hours": "{{hours}} giờ",
+      "streak": "Chuỗi học hiện tại: {{days}} ngày"
+    }
+  },
+  "courses": {
+    "title": "Khóa học đang học",
+    "progressLabel": "{{completed}}/{{total}} bài hoàn thành"
+  },
+  "achievements": {
+    "title": "Thành tích gần đây",
+    "earnedAt": "Đạt được: {{date}}"
+  },
+  "activities": {
+    "title": "Hoạt động gần đây",
+    "score": "Điểm",
+    "duration": "Thời lượng"
+  },
+  "security": {
+    "title": "Bảo mật tài khoản",
+    "current": "Hiện tại",
+    "lastActive": "Hoạt động gần nhất: {{date}}"
+  },
+  "appearance": {
+    "title": "Giao diện",
+    "themeLabel": "Chủ đề",
+    "themes": {
+      "light": "Sáng",
+      "dark": "Tối",
+      "system": "Hệ thống"
+    }
+  },
+  "notifications": {
+    "title": "Thông báo",
+    "items": {
+      "dailyReminder": {
+        "label": "Nhắc học hằng ngày",
+        "description": "Nhắc bạn học mỗi ngày"
+      },
+      "streakReminder": {
+        "label": "Nhắc streak",
+        "description": "Thông báo liên quan đến streak"
+      },
+      "achievement": {
+        "label": "Thành tích",
+        "description": "Khi bạn nhận được huy hiệu"
+      },
+      "weeklyReport": {
+        "label": "Báo cáo tuần",
+        "description": "Tổng kết tiến độ theo tuần"
+      }
+    }
+  },
+  "languageRegion": {
+    "title": "Ngôn ngữ & Khu vực",
+    "interfaceLanguage": "Ngôn ngữ giao diện",
+    "learningLanguage": "Ngôn ngữ học",
+    "languages": {
+      "en": "Tiếng Anh",
+      "vi": "Tiếng Việt",
+      "zh": "Tiếng Trung"
+    }
+  },
+  "learningPreferences": {
+    "title": "Tùy chọn học tập",
+    "dailyGoal": "Mục tiêu mỗi ngày (từ)",
+    "difficultyLevel": "Mức độ",
+    "levels": {
+      "beginner": "Cơ bản",
+      "intermediate": "Trung cấp",
+      "advanced": "Nâng cao"
+    },
+    "save": "Lưu tùy chọn"
+  }
+}
+
