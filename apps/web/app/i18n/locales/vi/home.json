@@ -1,108 +1,56 @@
 {
   "nav": {
-    "brand": "SpeakFlow English",
-    "features": "Tính năng",
-    "howItWorks": "Cách hoạt động",
-    "reviews": "Đánh giá",
-    "faq": "FAQ",
-    "cta": "Học thử miễn phí"
+    "home": "Trang chủ",
+    "courses": "Khóa học",
+    "community": "Cộng đồng",
+    "blog": "Bài viết",
+    "login": "Đăng nhập",
+    "startLearning": "Bắt đầu học"
   },
   "hero": {
-    "badge": "Nền tảng học từ vựng thông minh #1",
+    "badge": "Học tiếng Anh theo cách bạn yêu thích",
     "title": {
-      "line1": "Nắm vững từ vựng",
-      "highlight": "tiếng Anh nhanh",
-      "line3": "hơn bao giờ hết"
+      "line1": "Nói tiếng Anh",
+      "line2": "tự nhiên như",
+      "highlight": "ngườι bản xứ."
     },
-    "description": "SpeakFlow kết hợp Flashcard, Trắc nghiệm và Luyện nghe với thuật toán SRS để giúp bạn ghi nhớ từ vựng lâu dài một cách khoa học.",
+    "description": "SpeakFlow English giúp bạn tự tin giao tiếp bằng phương pháp thực hành chủ động và phản hồi cá nhân hóa.",
     "primaryCta": "Bắt đầu miễn phí",
-    "secondaryCta": "Khám phá khóa học",
-    "stats": [
-      {
-        "value": "50,000+",
-        "label": "Từ vựng trong thư viện"
-      },
-      {
-        "value": "120+",
-        "label": "Khóa học chuyên đề"
-      },
-      {
-        "value": "98%",
-        "label": "Học viên hài lòng"
-      }
-    ]
-  },
-  "dashboardCard": {
-    "title": "Dashboard học tập",
-    "live": "Live",
-    "description": "Một giao diện thống nhất cho học viên theo dõi tiến độ, streak và lộ trình ôn tập theo ngày.",
-    "weeklyGoal": {
-      "label": "Mục tiêu tuần này",
-      "value": "18 phiên học",
-      "progress": "78%",
-      "change": "+4 so với tuần trước"
-    },
-    "masteredWords": {
-      "label": "Từ đã thuộc",
-      "value": "1,240",
-      "streakLabel": "Streak 7 ngày",
-      "streakValue": "07"
-    },
-    "completedLessons": {
-      "label": "Bài học hoàn thành",
-      "value": "18/24",
-      "nextReview": "Ôn tập sau 2 giờ",
-      "nextSession": "Phiên học tiếp theo"
-    }
-  },
-  "socialProof": {
-    "items": [
-      {
-        "value": "92%",
-        "label": "Học viên duy trì streak trên 2 tuần"
-      },
-      {
-        "value": "3x",
-        "label": "Tăng tốc độ phản xạ tiếng Anh"
-      },
-      {
-        "value": "1M+",
-        "label": "Đoạn hội thoại đã được luyện tập"
-      },
-      {
-        "value": "24/7",
-        "label": "AI coach luôn sẵn sàng hỗ trợ"
-      }
-    ]
+    "secondaryCta": "Xem cách hoạt động",
+    "socialProof": "2,000+ học viên đang tiến bộ mỗi ngày"
   },
   "features": {
-    "eyebrow": "Features",
-    "title": "Mọi thứ bạn cần để học tiếng Anh hiệu quả trong một nền tảng",
+    "eyebrow": "Dành cho mọi mục tiêu",
+    "title": "Học tiếng Anh qua trải nghiệm cá nhân hóa dành riêng cho bạn",
     "items": [
       {
-        "title": "Luyện nói với AI Coach",
-        "description": "Thực hành hội thoại theo tình huống thực tế, nhận phản hồi tức thì về phát âm, ngữ điệu và độ tự nhiên."
+        "title": "Luyện nói thực tế",
+        "description": "Hội thoại mô phỏng tình huống thực tế, bám sát cuộc sống."
       },
       {
-        "title": "Lộ trình cá nhân hóa",
-        "description": "Hệ thống tự động phân tích điểm yếu để gợi ý bài học phù hợp với trình độ, mục tiêu và thời gian của bạn."
+        "title": "Lộ trình cá nhân",
+        "description": "AI phân tích trình độ và thiết kế lộ trình phù hợp với bạn."
       },
       {
-        "title": "Học từ vựng theo ngữ cảnh",
-        "description": "Không học vẹt. Mỗi từ đều đi kèm ví dụ, hình ảnh và bài tập ôn tập thông minh theo cơ chế lặp lại ngắt quãng."
+        "title": "Phản hồi thông minh",
+        "description": "Nhận nhận xét chi tiết về phát âm, ngữ pháp và cách diễn đạt."
       },
       {
-        "title": "Phân tích tiến độ rõ ràng",
-        "description": "Theo dõi số giờ học, độ chính xác, số từ đã ghi nhớ và tốc độ tiến bộ qua dashboard trực quan."
-      },
-      {
-        "title": "Cộng đồng luyện tập",
-        "description": "Tham gia phòng luyện nói, mini challenge và bảng xếp hạng để duy trì động lực học mỗi ngày."
-      },
-      {
-        "title": "Nội dung đa kỹ năng",
-        "description": "Kết hợp nghe, nói, đọc, viết thông qua video lessons, chủ đề hội thoại và tình huống công việc đời thực."
+        "title": "Học mọi lúc, mọi nơi",
+        "description": "Trên web, mobile và mọi thiết bị. Học khi bạn muốn."
       }
+    ]
+  },
+  "learningLevels": {
+    "eyebrow": "Lộ trình học linh hoạt",
+    "title": "Bắt đầu từ trình độ của bạn, đến mục tiêu của bạn",
+    "cta": "Kiểm tra trình độ miễn phí",
+    "levels": [
+      { "code": "A1", "name": "Beginner" },
+      { "code": "A2", "name": "Elementary" },
+      { "code": "B1", "name": "Intermediate" },
+      { "code": "B2", "name": "Upper-Intermediate" },
+      { "code": "C1", "name": "Advanced" }
     ]
   },
   "howItWorks": {
@@ -130,33 +78,6 @@
         "step": "04",
         "title": "Đo tiến bộ theo tuần",
         "description": "Báo cáo chi tiết kỹ năng mạnh/yếu và gợi ý điều chỉnh để đạt mục tiêu điểm số hoặc giao tiếp."
-      }
-    ]
-  },
-  "learningPaths": {
-    "eyebrow": "Lộ trình học",
-    "title": "Thiết kế riêng cho mục tiêu của bạn",
-    "items": [
-      "Giao tiếp công việc: họp, trình bày, viết email chuyên nghiệp",
-      "Luyện thi: IELTS Speaking, TOEIC Listening, phản xạ phỏng vấn",
-      "Giao tiếp đời sống: du lịch, networking, small talk tự nhiên"
-    ]
-  },
-  "outcomes": {
-    "eyebrow": "Cam kết kết quả",
-    "title": "Bạn sẽ thấy tiến bộ rõ sau 2 tuần",
-    "items": [
-      {
-        "week": "Tuần 1",
-        "result": "Tăng vốn từ vựng chủ đề trọng tâm"
-      },
-      {
-        "week": "Tuần 2",
-        "result": "Phản xạ hội thoại nhanh và tự tin hơn"
-      },
-      {
-        "week": "Tuần 4",
-        "result": "Có thể giao tiếp trôi chảy trong các tình huống quen thuộc"
       }
     ]
   },

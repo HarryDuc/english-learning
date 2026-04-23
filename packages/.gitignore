@@ -1,0 +1,7 @@
+# compiled output
+/dist
+/node_modules
+/build
+.turbo
+package-lock.json
+*/node_modules
